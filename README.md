@@ -42,7 +42,7 @@ import time) and `mast/annotation/` (step-onset annotation pipeline).
 | τ (TRAIL, main table) | 0.35 | +EDGE / +CG correlation threshold (Suppes geomean ∪ causal) |
 | τ (MAST, main table) | 0.50 | `--corr_threshold` for +EDGE / +CG on MAST |
 | τ_GI | 0.10 | `--propagation_threshold` — min boosted score to trigger Pass 2 (two-stage injection) |
-| Δ-cutoff (intervention validation) | 0.15 | `--threshold` in `intervention/run_pipeline.py` / `effect_aggregator.py`; edge counted "validated" when `Δ ≥ 0.15` (one-sided) — see appendix graph-construction semantics for the two-sided `|Δ| ≥ 0.15` variant used by the code |
+| Δ-cutoff (intervention validation) | 0.15 | `--threshold` in `intervention/run_pipeline.py` / `effect_aggregator.py` |
 
 ## Prompts
 
