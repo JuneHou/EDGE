@@ -90,18 +90,6 @@ institutional compute endpoint and personal API keys). Those backend
 branches were removed from the shell drivers; only `vllm` and `litellm`
 backends remain, matching the scripts actually shipped here.
 
-## What is NOT included
-
-- No raw TRAIL/MAST trace data, no annotation files, no model prediction
-  outputs.
-- The two additional API-runner backends present in the source repos for
-  both benchmarks (tied to a specific institutional compute endpoint and
-  personal API keys) — only the `vllm` and `litellm` runners ship here.
-- MAST's `eval/run_eval_graph_inject.py` (a "pure-cut" +EDGE variant that is
-  NOT the runner behind the main results table — shipping it would invite the
-  runner-confusion this release is trying to avoid; the main-table MAST
-  +EDGE runner is `eval/full_run_eval_graph_inject.py` / `full_run_eval_graph_inject_api.py`).
-- `MAST/eval/fix_pass2_brackets.py` (hardcoded local default path).
 
 ## Expected data layout (bring your own, from the public releases)
 
