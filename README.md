@@ -1,7 +1,7 @@
-# CASCADE — anonymous code release
+# EDGE — anonymous code release
 
 This repository contains the code, released causal graphs, and prompts for the
-CASCADE / EDGE error-dependency-graph pipeline, evaluated on TRAIL and MAST.
+EDGE error-dependency-graph pipeline, evaluated on TRAIL and MAST.
 It ships code + graphs + prompts only — no benchmark trace data and no model
 prediction outputs. All judge/detector prompts referenced below are inline
 string constants in the listed scripts (no external prompt files).
