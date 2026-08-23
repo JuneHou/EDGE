@@ -1,0 +1,41 @@
+# Benchmark data — bring your own from the public TRAIL / MAST releases
+data/
+trail/data/
+mast/data/
+trail/processed_annotations_gaia/
+trail/processed_annotations_swe_bench/
+
+# Run outputs: predictions, metrics, constructed graphs from your own runs
+outputs/
+outputs_*/
+graph_outputs/
+*-metrics.txt
+*-metrics.json
+*_hits.json
+
+# Model cache
+models/
+*.safetensors
+*.bin
+*.pt
+.cache/
+huggingface/
+
+# Credentials
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/

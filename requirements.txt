@@ -1,0 +1,17 @@
+# EDGE — Python dependencies (Python >= 3.8)
+#
+# Core: every stage (graph construction, intervention validation, evaluation)
+# uses litellm for API-backed model calls and tqdm for progress.
+litellm>=1.81
+tqdm>=4.65
+python-dotenv>=1.0
+
+# Scoring: calculate_scores.py / calculate_scores_yesno.py
+scikit-learn>=1.3
+numpy>=1.24
+scipy>=1.10
+
+# Local serving — only needed for the *_vllm.py runners. Skip these if you
+# evaluate exclusively through hosted APIs.
+# vllm>=0.8
+# transformers>=4.40

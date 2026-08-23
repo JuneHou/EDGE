@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software or the released dependency graphs, please cite the paper below."
+title: "EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems"
+abstract: >-
+  Code, released error-dependency graphs, and prompts for EDGE, a framework for
+  multi-error attribution in LLM agent traces. EDGE constructs an error dependency
+  graph from observed error events, validates a causal subset through controlled
+  counterfactual rollout, and uses the resulting inference graph to guide a two-stage
+  LLM-as-judge detector. Evaluated on the TRAIL and MAST benchmarks.
+type: software
+license: MIT
+repository-code: "https://github.com/JuneHou/EDGE"
+keywords:
+  - LLM agents
+  - multi-agent systems
+  - failure attribution
+  - error propagation
+  - causal discovery
+authors:
+  - family-names: Hou
+    given-names: Jun
+    affiliation: Virginia Tech
+  - family-names: Pitre
+    given-names: Priya
+    affiliation: Virginia Tech
+  - family-names: Fang
+    given-names: Yi
+    affiliation: Virginia Tech
+  - family-names: Wang
+    given-names: Xuan
+    affiliation: Virginia Tech
+preferred-citation:
+  type: conference-paper
+  title: "EDGE: Error Dependency Graph-Guided Multi-Error Attribution in Multi-Agent LLM Systems"
+  collection-title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+  year: 2026
+  authors:
+    - family-names: Hou
+      given-names: Jun
+      affiliation: Virginia Tech
+    - family-names: Pitre
+      given-names: Priya
+      affiliation: Virginia Tech
+    - family-names: Fang
+      given-names: Yi
+      affiliation: Virginia Tech
+    - family-names: Wang
+      given-names: Xuan
+      affiliation: Virginia Tech
